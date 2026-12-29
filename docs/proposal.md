@@ -52,9 +52,9 @@ Off-takers are **not named** in this summary. No buyer should be described as se
 - **Safety and regulatory risk:** Handling, storage, transport, and workplace practices must meet applicable safety and environmental requirements.
 - **Execution risk:** PlasticLoop is early-stage, so assumptions need to be tested against real collection, quality, cost, and sales data.
 
-## AYCF Saki pilot
+## Saki pilot
 
-PlasticLoop is also being developed through a proposed AYCF pilot in Saki. The pilot is **founder-led**, currently **unregistered**, and has **no fiscal sponsor**. This status should be stated plainly in any application or partnership discussion, and funding should only be accepted through a route that is appropriate for that status.
+PlasticLoop is also being developed through a proposed pilot in Saki. The pilot is **founder-led**, currently **unregistered**, and has **no fiscal sponsor**. This status should be stated plainly in any application or partnership discussion, and funding should only be accepted through a route that is appropriate for that status.
 
 The pilot focuses on:
 
