@@ -2,20 +2,23 @@
 
 This roadmap is directional, not a promise of dates. PlasticLoop is early-stage, with no stable release and no verified adoption metrics yet.
 
+The funding ask is US$4,999.50 in total, as set out in [proposal.md](proposal.md). That is the only funding ask in this repository.
+
 ## Phase 0 — Foundations (current)
 
 - [x] Public repository and honest README
 - [x] CONTRIBUTING guide and issue templates
 - [ ] Vision/scope document (`docs/vision.md`)
-- [ ] Licence decision
+- [x] Licence decision — MIT, see [../LICENSE](../LICENSE)
 - [ ] Code of conduct
 
 ## Phase 1 — First build
 
 - [ ] Architecture notes (`docs/architecture.md`)
-- [ ] Initial structure, tooling, tests, and CI
+- [x] Initial structure and tooling (`package.json`, `src/`, `test/`)
+- [x] Automated tests and CI (`.github/workflows/ci.yml`)
 - [ ] Smallest useful end-to-end slice
-- [ ] Getting-started guide (`docs/getting-started.md`)
+- [x] Getting-started guide ([getting-started.md](getting-started.md))
 
 ## Phase 2 — Feedback and hardening
 
@@ -29,4 +32,4 @@ This roadmap is directional, not a promise of dates. PlasticLoop is early-stage,
 - [ ] Verified metrics only, with sources
 - [ ] Contributor community growth
 
-Last updated: December 2026. Items may change as scope is clarified in public.
+Last updated: 29 December 2026. Items may change as scope is clarified in public.
