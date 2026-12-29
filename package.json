@@ -1,0 +1,15 @@
+{
+  "name": "plasticloop",
+  "version": "0.1.0",
+  "description": "PlasticLoop — early-stage open-source project, built in the open.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  }
+}
