@@ -52,6 +52,43 @@ Off-takers are **not named** in this summary. No buyer should be described as se
 - **Safety and regulatory risk:** Handling, storage, transport, and workplace practices must meet applicable safety and environmental requirements.
 - **Execution risk:** PlasticLoop is early-stage, so assumptions need to be tested against real collection, quality, cost, and sales data.
 
+## AYCF Saki pilot
+
+PlasticLoop is also being developed through a proposed AYCF pilot in Saki. The pilot is **founder-led**, currently **unregistered**, and has **no fiscal sponsor**. This status should be stated plainly in any application or partnership discussion, and funding should only be accepted through a route that is appropriate for that status.
+
+The pilot focuses on:
+
+- PET **collection**;
+- **sorting** collected material by type and quality;
+- community **awareness** on plastic waste, separation, and recycling.
+
+No filled application form or private identification details are published in this repository.
+
+### Pilot budget
+
+| Item | Amount (US$) |
+| --- | ---: |
+| Coordinator | 1,800.00 |
+| Travel | 480.00 |
+| Equipment | 445.00 |
+| Awareness | 500.00 |
+| PPE | 400.00 |
+| Phone | 360.00 |
+| Monitoring | 300.00 |
+| Administration | 260.00 |
+| **Direct costs** | **4,545.00** |
+| Indirect costs | 454.50 |
+| **Total** | **4,999.50** |
+
+### Intended outcomes
+
+- a tested small-scale pilot for collection, sorting, and awareness in Saki;
+- practical data on volumes collected, material quality, participation, costs, and operational constraints;
+- relationships with community participants and other local stakeholders;
+- documented lessons to decide whether and how to scale, formalise, or revise the model.
+
+These outcomes are intended results, not guaranteed results. Actual outcomes will depend on participation, supply, material quality, buyer demand, costs, and delivery conditions.
+
 ## Status
 
 These figures are proposal assumptions to be validated. They are projections only and are **not guaranteed**.
