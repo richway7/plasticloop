@@ -12,7 +12,7 @@ Thank you for your interest. PlasticLoop is early-stage: there is no stable rele
 
 1. Fork the repository and create a branch from `main`.
 2. Make your change and update documentation alongside it.
-3. Add or update tests where relevant (test tooling is still to be set up).
+3. Add or update tests where relevant, and run `npm test` (Node.js 20 or later). Continuous integration runs the same test command on pushes to `main` and on pull requests.
 4. Open a pull request explaining what changed, why, and how you tested it.
 
 ## Reporting problems
@@ -23,6 +23,10 @@ Use the issue templates. Include steps to reproduce, expected behaviour, actual 
 
 Please do not add adoption, download, or contributor figures unless they are verified and sourced. Early-stage status is stated plainly in the README.
 
+## Funding figures
+
+The only funding ask in this repository is US$4,999.50 in total, as set out in [docs/proposal.md](docs/proposal.md). Please do not add another funding figure without updating the README, proposal, and roadmap together.
+
 ## Licence
 
-No licence has been chosen yet. By contributing, please be aware licensing is still to be confirmed before any release.
+PlasticLoop is released under the MIT licence; see [LICENSE](LICENSE). By contributing, you agree that your contributions will be licensed under the same MIT licence.
