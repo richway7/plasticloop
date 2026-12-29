@@ -4,19 +4,22 @@ This document summarises the current PlasticLoop proposal. It is a planning summ
 
 ## Funding sought
 
-- **Raise:** ₦2.5 million.
-- The raise is intended to support start-up equipment, initial working capital, collection and handling, and early operations. Final allocations should be confirmed against supplier quotations and operating costs before funds are committed.
+**Funding sought: US$4,999.50 in total.**
+
+This is the only funding ask in this repository. It is the budget for the proposed Saki pilot set out below: US$4,545.00 in direct costs plus US$454.50 in indirect costs. Final allocations should be confirmed against supplier quotations and operating costs before funds are committed.
+
+The trading figures in the next section are operating assumptions to be validated. They are not a separate funding ask, and no other amount is being sought in this document.
 
 ## Trading assumptions
 
 | Item | Assumption |
-| --- | ---: |
+| --- | --- |
 | Buying price | ₦125 per kg |
 | Selling price | ₦175 per kg |
 | Gross spread | ₦50 per kg |
 | Target volume | 8–25 tonnes per month |
 
-At the assumed ₦50 per kg gross spread, 8–25 tonnes per month corresponds to an illustrative gross spread of ₦400,000–₦1,250,000 per month **before** collection, transport, labour, rent, fuel, sorting losses, rejected material, equipment maintenance, financing, tax, and other operating costs. This is not profit and is not guaranteed.
+At the assumed ₦50 per kg gross spread, 8–25 tonnes per month corresponds to an illustrative gross spread of ₦400,000–₦1,250,000 per month before collection, transport, labour, rent, fuel, sorting losses, rejected material, equipment maintenance, financing, tax, and other operating costs. This is not profit and is not guaranteed.
 
 Prices and volumes may change. Actual buying and selling prices must be confirmed for each transaction, and no projection in this document should be treated as assured income or return.
 
@@ -37,7 +40,7 @@ Final equipment choices, specifications, suppliers, and prices are to be confirm
 
 ## Off-takers
 
-Off-takers are **not named** in this summary. No buyer should be described as secured unless there is a current written agreement or confirmed purchase arrangement. Buyer requirements for material quality, contamination, bale size, delivery location, payment timing, and minimum volume should be confirmed before material is accumulated for a particular buyer.
+Off-takers are not named in this summary. No buyer should be described as secured unless there is a current written agreement or confirmed purchase arrangement. Buyer requirements for material quality, contamination, bale size, delivery location, payment timing, and minimum volume should be confirmed before material is accumulated for a particular buyer.
 
 ## Key risks
 
@@ -54,17 +57,17 @@ Off-takers are **not named** in this summary. No buyer should be described as se
 
 ## Saki pilot
 
-PlasticLoop is also being developed through a proposed pilot in Saki. The pilot is **founder-led**, currently **unregistered**, and has **no fiscal sponsor**. This status should be stated plainly in any application or partnership discussion, and funding should only be accepted through a route that is appropriate for that status.
+PlasticLoop is also being developed through a proposed pilot in Saki. The pilot is founder-led, currently unregistered, and has no fiscal sponsor. This status should be stated plainly in any application or partnership discussion, and funding should only be accepted through a route that is appropriate for that status.
 
 The pilot focuses on:
 
-- PET **collection**;
-- **sorting** collected material by type and quality;
-- community **awareness** on plastic waste, separation, and recycling.
+- PET collection;
+- sorting collected material by type and quality;
+- community awareness on plastic waste, separation, and recycling.
 
 No filled application form or private identification details are published in this repository.
 
-### Pilot budget
+### Pilot budget — the funding ask
 
 | Item | Amount (US$) |
 | --- | ---: |
@@ -77,8 +80,8 @@ No filled application form or private identification details are published in th
 | Monitoring | 300.00 |
 | Administration | 260.00 |
 | **Direct costs** | **4,545.00** |
-| Indirect costs | 454.50 |
-| **Total** | **4,999.50** |
+| **Indirect costs** | **454.50** |
+| **Total funding sought** | **4,999.50** |
 
 ### Intended outcomes
 
@@ -91,4 +94,6 @@ These outcomes are intended results, not guaranteed results. Actual outcomes wil
 
 ## Status
 
-These figures are proposal assumptions to be validated. They are projections only and are **not guaranteed**.
+These figures are proposal assumptions to be validated. They are projections only and are not guaranteed.
+
+PlasticLoop is released under the MIT licence; see [../LICENSE](../LICENSE).
